@@ -1,2 +1,0 @@
-# opensciencegame.github.io
-TBA
